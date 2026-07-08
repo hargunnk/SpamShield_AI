@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpamShield AI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+   
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="main-container">
+
+    <div class="glass-card">
+
+        <div class="logo">
+            <i class="fa-solid fa-shield-virus"></i>
+        </div>
+
+        <h1>SpamShield AI</h1>
+
+        <p class="subtitle">
+            Intelligent Email & SMS Spam Detection System
+        </p>
+
+        <form action="/predict" method="POST">
+
+            <textarea
+    id="message"
+    name="message"
+    placeholder="✉️ Paste your Email or SMS here..."
+    required>{{ message if message else '' }}</textarea>
+            <div class="buttons">
+
+                <button type="submit" class="predict-btn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Analyze
+                </button>
+
+                <button type="button" class="clear-btn" id="clearBtn">
+                    <i class="fa-solid fa-trash"></i>
+                    Clear
+                </button>
+   
+
+
+            </div>
+
+        </form>
+
+        {% if prediction %}
+
+        <div class="result-card">
+
+            {% if prediction == "Spam Mail" %}
+
+            <div class="spam-box">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+                <h2>Spam Detected</h2>
+
+            </div>
+
+            {% else %}
+
+            <div class="ham-box">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h2>Safe Message</h2>
+
+            </div>
+
+            {% endif %}
+
+            <div class="confidence">
+
+                <span>Confidence</span>
+
+                <div class="progress">
+
+                    <div class="progress-bar"
+                         style="width: {{ confidence }}%;">
+
+                        {{ confidence }}%
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        {% endif %}
+
+        <div class="footer">
+
+            <p>
+                <i class="fa-solid fa-robot"></i>
+
+                Powered by Flask • Scikit-Learn • Logistic Regression • TF-IDF
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JavaScript -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

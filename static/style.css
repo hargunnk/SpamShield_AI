@@ -1,0 +1,277 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    background-size:400% 400%;
+    animation:gradient 15s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+/* Animated Background */
+
+@keyframes gradient{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+.background{
+
+position:absolute;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 20%,rgba(255,255,255,.12),transparent 30%),
+radial-gradient(circle at 80% 30%,rgba(0,255,255,.10),transparent 25%),
+radial-gradient(circle at 50% 80%,rgba(255,255,255,.08),transparent 30%);
+z-index:-1;
+
+}
+
+.main-container{
+
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:30px;
+
+}
+
+.glass-card{
+
+width:760px;
+max-width:95%;
+padding:40px;
+border-radius:25px;
+background:rgba(255,255,255,.10);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.2);
+box-shadow:0 20px 40px rgba(0,0,0,.45);
+text-align:center;
+
+}
+
+.logo{
+
+font-size:60px;
+color:#38bdf8;
+margin-bottom:15px;
+animation:float 3s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+0%{transform:translateY(0);}
+50%{transform:translateY(-8px);}
+100%{transform:translateY(0);}
+
+}
+
+h1{
+
+color:white;
+font-size:42px;
+margin-bottom:10px;
+
+}
+
+.subtitle{
+
+color:#dbeafe;
+font-size:18px;
+margin-bottom:30px;
+
+}
+
+textarea{
+
+width:100%;
+height:220px;
+border:none;
+outline:none;
+resize:none;
+padding:18px;
+font-size:16px;
+border-radius:18px;
+background:white;
+margin-bottom:25px;
+transition:.3s;
+
+}
+
+textarea:focus{
+
+box-shadow:0 0 20px #38bdf8;
+
+}
+
+.buttons{
+
+display:flex;
+gap:20px;
+
+}
+
+button{
+
+flex:1;
+padding:15px;
+border:none;
+border-radius:12px;
+font-size:18px;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+
+}
+
+.predict-btn{
+
+background:linear-gradient(90deg,#2563eb,#06b6d4);
+color:white;
+
+}
+
+.predict-btn:hover{
+
+transform:translateY(-3px);
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+
+}
+
+.clear-btn{
+
+background:#ef4444;
+color:white;
+
+}
+
+.clear-btn:hover{
+
+background:#dc2626;
+
+}
+
+.result-card{
+
+margin-top:35px;
+padding:25px;
+border-radius:18px;
+background:rgba(255,255,255,.08);
+
+}
+
+.spam-box{
+
+color:#ff4d4d;
+font-size:30px;
+font-weight:bold;
+
+}
+
+.ham-box{
+
+color:#22c55e;
+font-size:30px;
+font-weight:bold;
+
+}
+
+.progress{
+
+width:100%;
+height:18px;
+background:#cbd5e1;
+border-radius:30px;
+overflow:hidden;
+margin-top:15px;
+
+}
+
+.progress-bar{
+
+height:100%;
+background:linear-gradient(90deg,#22c55e,#16a34a);
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:12px;
+font-weight:bold;
+transition:width .8s ease;
+
+}
+
+.confidence{
+
+margin-top:20px;
+color:white;
+font-size:18px;
+
+}
+
+.footer{
+
+margin-top:35px;
+font-size:14px;
+color:#cbd5e1;
+
+}
+
+@media(max-width:768px){
+
+.glass-card{
+
+padding:25px;
+
+}
+
+h1{
+
+font-size:32px;
+
+}
+
+.logo{
+
+font-size:45px;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+textarea{
+
+height:180px;
+
+}
+
+}
