@@ -1,5 +1,6 @@
 from flask import Flask, render_template, request
 import joblib
+import os
 
 app = Flask(__name__)
 
@@ -46,4 +47,7 @@ def predict():
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    # Get the port from Render's environment, default to 5000 for local development
+    port = int(os.environ.get("PORT", 5000))
+    # Bind to 0.0.0.0 so Render can expose the port
+    app.run(host="0.0.0.0", port=port, debug=False)
