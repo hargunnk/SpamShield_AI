@@ -1,20 +1,237 @@
-# SpamShield AI 🛡️
+# 🛡️ SpamShield AI
 
-SpamShield AI is a machine learning web application built with Flask that classifies text messages or emails as either **Spam** or **Safe**. It uses a pre-trained scikit-learn Logistic Regression model and a TF-IDF vectorizer to analyze the input text and provide a prediction along with a confidence score.
+<div align="center">
 
-## Features
-- **Real-time Prediction:** Enter any message and instantly see if it's spam.
-- **Confidence Scoring:** Displays the percentage confidence of the model's prediction.
-- **Production-Ready:** Configured to run on modern cloud platforms (like Render) using Gunicorn.
+### Intelligent Email & SMS Spam Detection System
 
-## Tech Stack
-- **Backend:** Python, Flask, Gunicorn
-- **Machine Learning:** Scikit-Learn (v1.6.1), Joblib, TF-IDF Vectorization
-- **Frontend:** HTML/CSS (Jinja2 Templates)
+A Machine Learning-powered web application that classifies Email and SMS messages as **Spam** or **Safe (Ham)** in real time.
 
-## Local Setup
+🌐 **Live Demo:** https://spamshield-001.onrender.com
 
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/hargunnk/SpamShield_AI.git](https://github.com/hargunnk/SpamShield_AI.git)
-   cd SpamShield_AI
+</div>
+
+---
+
+## 📖 Overview
+
+SpamShield AI is a lightweight and efficient Machine Learning web application developed using **Python**, **Flask**, and **Scikit-learn**. It detects spam messages by analyzing the text content using **Natural Language Processing (NLP)** techniques.
+
+The application converts user input into numerical features using **TF-IDF Vectorization**, and a trained **Logistic Regression** model predicts whether the message is **Spam** or **Safe (Ham)**. The prediction is displayed instantly with a confidence score through a modern and responsive user interface.
+
+---
+
+## 🚀 Live Demo
+
+**Try the application here:**
+
+👉 https://spamshield-001.onrender.com
+
+---
+
+## ✨ Features
+
+- 📩 Detects Spam and Safe (Ham) messages
+- ⚡ Real-time prediction
+- 📊 Displays confidence score
+- 🤖 Machine Learning-based classification
+- 🧠 TF-IDF text vectorization
+- 🎨 Modern Glassmorphism UI
+- 📱 Responsive design
+- 🌐 Flask web deployment
+- 🧹 Simple and intuitive interface
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+- Font Awesome
+
+### Backend
+- Python
+- Flask
+
+### Machine Learning
+- Scikit-learn
+- Logistic Regression
+- TF-IDF Vectorizer
+- Joblib
+
+---
+
+## 📂 Project Structure
+
+```text
+SpamShield_AI/
+│
+├── app.py
+├── spam_model.pkl
+├── tfidf_vectorizer.pkl
+├── requirements.txt
+│
+├── templates/
+│   └── index.html
+│
+├── static/
+│   ├── style.css
+│   └── script.js
+│
+└── README.md
+```
+
+---
+
+## ⚙️ How It Works
+
+```text
+User
+   │
+   ▼
+Enter Email/SMS Message
+   │
+   ▼
+Flask Receives Input
+   │
+   ▼
+Text Preprocessing
+   │
+   ▼
+TF-IDF Vectorization
+   │
+   ▼
+Logistic Regression Model
+   │
+   ▼
+Spam / Safe Prediction
+   │
+   ▼
+Confidence Score
+   │
+   ▼
+Display Result
+```
+
+---
+
+## 🧠 Machine Learning Workflow
+
+- Load trained Logistic Regression model
+- Accept user input
+- Convert text into TF-IDF vectors
+- Predict Spam or Safe message
+- Calculate confidence score
+- Display prediction on the webpage
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of your project here.
+
+```
+screenshots/
+│
+├── home.png
+├── spam_prediction.png
+└── safe_prediction.png
+```
+
+---
+
+## 🚀 Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/your-username/SpamShield-AI.git
+```
+
+### Move into Project
+
+```bash
+cd SpamShield-AI
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run Flask App
+
+```bash
+python app.py
+```
+
+Open your browser and visit:
+
+```
+http://127.0.0.1:5000
+```
+
+---
+
+## 📊 Model Details
+
+| Component | Description |
+|-----------|-------------|
+| Algorithm | Logistic Regression |
+| Feature Extraction | TF-IDF |
+| Problem Type | Binary Classification |
+| Input | Email / SMS Text |
+| Output | Spam or Safe (Ham) |
+
+---
+
+## 🎯 Future Improvements
+
+- 🔹 Deep Learning models (LSTM/BERT)
+- 🔹 Phishing URL detection
+- 🔹 Multi-language spam detection
+- 🔹 Email attachment analysis
+- 🔹 REST API support
+- 🔹 User authentication
+- 🔹 Prediction history dashboard
+- 🔹 Dark/Light theme toggle
+
+---
+
+## 👨‍💻 Developed By
+
+**Hargunn Kaur**
+
+Machine Learning • Python • Flask • Web Development
+
+---
+
+## 📄 License
+
+This project is developed for educational and learning purposes.
+
+---
+
+## ⭐ Support
+
+If you found this project helpful:
+
+⭐ Star the repository
+
+🍴 Fork the repository
+
+📢 Share it with others
+
+---
+
+<div align="center">
+
+### Thank you for visiting SpamShield AI!
+
+**Detect Spam Smarter. Stay Safe.**
+
+🌐 Live Demo: https://spamshield-001.onrender.com
+
+</div>
